@@ -1,3 +1,4 @@
+
 # Nipurn Verma Portfolio
 
 A responsive, single-page portfolio built with semantic HTML, CSS, and vanilla JavaScript. It has no build step or external runtime dependencies and can be deployed as a static site.
@@ -19,3 +20,5 @@ Add confirmed repository and live-demo URLs in the relevant project detail cards
 ## Deploy
 
 This is a static site. Import the folder into Vercel with no build command and set the output directory to `.`. The included `vercel.json` applies standard security headers.
+# nipurn-portfolio
+
